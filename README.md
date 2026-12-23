@@ -14,17 +14,11 @@
 
 一条蛇会把我贡献图上的绿格子逐个吃掉，由 `.github/workflows/snake.yml` 每天自动生成。
 
-<!--
-第一次运行工作流之后再启用下面这段：
-先到仓库的 Actions 页手动跑一次 "Generate contribution snake"，
-确认 output 分支里出现了 github-snake.svg，然后删掉本注释的前后两行。
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/hjchjc123456/hjchjc123456/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/hjchjc123456/hjchjc123456/output/github-snake.svg" />
   <img alt="贡献图贪吃蛇" src="https://raw.githubusercontent.com/hjchjc123456/hjchjc123456/output/github-snake.svg" width="100%" />
 </picture>
--->
 
 <!--
 可选：另一张实时统计卡（star / 提交 / PR 数）。
