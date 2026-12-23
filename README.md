@@ -2,7 +2,7 @@
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2E7B57&center=true&vCenter=true&width=435&lines=First+PR+merged!;Exploring+GitHub+one+repo+at+a+time;Nice+to+meet+you)
 
-刚刚在 `firstcontributions/first-contributions` 提交了人生第一个 Pull Request，从这里开始我的开源之旅。
+回首向来萧瑟处，也无风雨也无晴。
 
 ### 📊 我的连续打卡
 
